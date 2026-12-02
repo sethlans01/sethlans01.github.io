@@ -1,134 +1,280 @@
-<!DOCTYPE html>
-<html style="font-size: 16px;">
-  <head>
-    <title>Home - Andrea Iodice</title>
-    <link rel="stylesheet" href="nicepage.css" media="screen">
-    <link rel="stylesheet" href="index.css" media="screen">
-    <script class="u-script" type="text/javascript" src="jquery.js" defer=""></script>
-    <script class="u-script" type="text/javascript" src="nicepage.js" defer=""></script>
-    <meta name="generator" content="Nicepage 4.10.5, nicepage.com">
-    <link id="u-theme-google-font" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i|Open+Sans:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i">
-    <link rel="icon" type="image/x-icon" href="/images/logofinal1.png">
-    
-    
-    <script type="application/ld+json">{
-		"@context": "http://schema.org",
-		"@type": "Organization",
-		"name": "",
-		"logo": "images/logofinal1.png",
-		"sameAs": [
-				"mailto:sethlans01.developer@gmail.com",
-				"https://github.com/sethlans01"
-		]
-    }</script>
+<!doctype html>
+<html lang="it" data-lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrea Iodice</title>
+<meta name="description" content="Andrea Iodice - Cloud Engineer a Milano. Progetti, esperienza e materiali didattici.">
+<link rel="icon" href="images/logofinal1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0d14; --bg-2:#11141e; --card:#151926; --line:#232a3b;
+  --text:#e7eaf2; --muted:#8f98ad; --accent:#7c6cff; --accent-2:#38bdf8;
+  --chip:#1c2133;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#f7f8fb; --bg-2:#eef0f6; --card:#ffffff; --line:#e2e6ef;
+    --text:#141826; --muted:#5b6478; --accent:#5b4cf0; --accent-2:#0284c7; --chip:#eef0f8;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+html[data-lang="it"] .en, html[data-lang="en"] .it{display:none}
 
-    <meta name="theme-color" content="#478ac9">
-    <meta title="Home">
+/* nav */
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand img{width:30px;height:30px}
+.links{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:12px}
+.lang button{background:none;border:0;color:var(--muted);padding:5px 9px;cursor:pointer;font:inherit}
+html[data-lang="it"] .lang [data-set="it"], html[data-lang="en"] .lang [data-set="en"]{background:var(--accent);color:#fff}
 
-  </head>
+/* hero */
+.hero{padding:110px 0 90px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -10% auto auto;width:640px;height:640px;border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--accent) 35%,transparent),transparent 65%);filter:blur(20px);z-index:-1}
+.eyebrow{color:var(--accent-2);font-size:14px;margin-bottom:18px}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:620px;color:var(--muted);font-size:18px;margin:22px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--card)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:44px}
+.chip{font-size:13px;padding:5px 11px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--muted)}
 
-  <body data-home-page="index.html" data-home-page-title="Home" class="u-body u-xl-mode">
-    <header class="u-black u-clearfix u-header u-header" id="sec-2140">
-      <div class="u-clearfix u-sheet u-sheet-1">
-        <a href="index.html" class="u-image u-logo u-image-1" title="Home" data-image-width="150" data-image-height="150">
-          <img src="images/logofinal1.png" class="u-logo-image u-logo-image-1">
-        </a>
-        <p class="u-custom-font u-heading-font u-text u-text-default u-text-1">Andrea Iodice</p>
-        <div class="icons">
-          <a href="./ita/index.html" id="ita">ITA</a>
-          <a href="index.html" id="eng">ENG</a>
-        </div>
-      </div>
-    </header>
-    <section class="u-clearfix u-custom-color-2 u-section-1" id="sec-91d0">
-      <div class="u-clearfix u-sheet u-sheet-1">
-        <div class="u-clearfix u-expanded-width u-layout-wrap u-layout-wrap-1">
-          <div class="u-layout">
-            <div class="u-layout-row">
-              <div class="u-container-style u-layout-cell u-size-30 u-layout-cell-1">
-                <div class="u-container-layout u-valign-middle u-container-layout-1">
-                  <p class="u-heading-font u-text u-text-1"> Hello!<br>I'm Andrea and I'm a Computer Science Engineering student at Politecnico di Milano. <br>I'm a representative of students of Computer Science Engineering.<br>
-                    <br>Here you can find my collection of projects that I have been doing over the past years.<br>Have fun!
-                  </p>
-                </div>
-              </div>
-              <div class="u-container-style u-layout-cell u-size-30 u-layout-cell-2">
-                <div class="u-container-layout u-valign-middle u-container-layout-2">
-                  <img class="u-image u-image-default u-preserve-proportions u-image-1" src="images/pc.png" alt="" data-image-width="700" data-image-height="700">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="u-align-center u-clearfix u-palette-1-dark-3 u-section-2" id="carousel_ecda">
-      <div class="u-clearfix u-sheet u-sheet-1">
-        <h1 class="u-text u-text-default u-text-1">Projects<span style="font-weight: 700;"></span>
-        </h1>
-        <div class="u-expanded-width u-list u-list-1">
-          <div class="u-repeater u-repeater-1">
-            <!------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------>
-            <a href="https://github.com/sethlans01/music-master" target="_blank">
-              <div class="u-align-center u-container-style u-custom-color-4 u-hover-feature u-list-item u-radius-20 u-repeater-item u-shape-round u-video-cover u-list-item-2">
-                <div class="u-container-layout u-similar-container u-valign-top u-container-layout-2"><span class="u-file-icon u-icon u-text-palette-3-light-2 u-icon-2"><img src="images/6.png" alt=""></span>
-                  <h4 class="u-text u-text-3">Music master</h4>
-                </div>
-              </div>
-            </a>
-            <!------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------>
-            <a href="https://github.com/sethlans01/Labirinto" target="_blank">
-              <div class="u-align-center u-container-style u-custom-color-4 u-hover-feature u-list-item u-radius-20 u-repeater-item u-shape-round u-video-cover u-list-item-3">
-                <div class="u-container-layout u-similar-container u-valign-top u-container-layout-3"><span class="u-file-icon u-icon u-text-palette-3-light-2 u-icon-3"><img src="images/7.png" alt=""></span>
-                  <h4 class="u-text u-text-4"> Labirinto<span style="font-weight: 400;"></span>
-                  </h4>
-                </div>
-              </div>
-            </a>
-            <!------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------>
-            <a href="../ita/appunti.html" target="_blank">
-              <div class="u-align-center u-container-style u-custom-color-4 u-hover-feature u-list-item u-radius-20 u-repeater-item u-shape-round u-video-cover u-list-item-3">
-                <div class="u-container-layout u-similar-container u-valign-top u-container-layout-3"><span class="u-file-icon u-icon u-text-palette-3-light-2 u-icon-3"><img src="images/8.png" alt=""></span>
-                  <h4 class="u-text u-text-4"> Notes<span style="font-weight: 400;"></span>
-                  </h4>
-                </div>
-              </div>
-            </a>
-            <!------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------>
-            <a href="../ita/scuola.html" target="_blank">
-              <div class="u-align-center u-container-style u-custom-color-4 u-hover-feature u-list-item u-radius-20 u-repeater-item u-shape-round u-video-cover u-list-item-3">
-                <div class="u-container-layout u-similar-container u-valign-top u-container-layout-3"><span class="u-file-icon u-icon u-text-palette-3-light-2 u-icon-3"><img src="images/12.png" alt=""></span>
-                  <h4 class="u-text u-text-4"> School Material<span style="font-weight: 400;"></span>
-                  </h4>
-                </div>
-              </div>
-            </a>
-            <!------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------>
-            <a href="../mix/win.html" target="_blank">
-              <div class="u-align-center u-container-style u-custom-color-4 u-hover-feature u-list-item u-radius-20 u-repeater-item u-shape-round u-video-cover u-list-item-3">
-                <div class="u-container-layout u-similar-container u-valign-top u-container-layout-3"><span class="u-file-icon u-icon u-text-palette-3-light-2 u-icon-3"><img src="images/10-variant.png" alt=""></span>
-                  <h4 class="u-text u-text-4"> WIN C++ Functions<span style="font-weight: 400;"></span>
-                  </h4>
-                </div>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-      
-      
-      
-    </section>
-    
-    
-    <footer class="u-align-center-md u-align-center-sm u-align-center-xs u-black u-clearfix u-footer" id="sec-f779"><div class="u-clearfix u-sheet u-sheet-1">
-        <div class="u-align-left u-social-icons u-spacing-10 u-social-icons-1">
-          <a class="u-social-url" title="Mail" target="_blank" href="mailto:sethlans01.developer@gmail.com"><span class="u-file-icon u-icon u-social-facebook u-social-icon u-text-palette-4-light-2 u-icon-1"><img src="images/2.png" alt=""></span>
-          </a>
-          <a class="u-social-url" title="GitHub" target="_blank" href="https://github.com/sethlans01"><span class="u-file-icon u-icon u-social-icon u-social-twitter u-text-palette-4-light-2 u-icon-2"><img src="images/3.png" alt=""></span>
-          </a>
-        </div>
-        <p class="u-align-center-lg u-align-center-md u-align-center-xl u-text u-text-1">Contact Me</p>
-      </div></footer>
-  </body>
+/* sections */
+section{padding:80px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:36px}
+.sec-head .n{color:var(--accent);font-size:14px}
+h2{font-size:30px;letter-spacing:-.02em}
+
+/* timeline */
+.tl{display:grid;gap:4px}
+.job{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:22px 0;border-bottom:1px dashed var(--line)}
+.job:last-child{border:0}
+.job .when{color:var(--muted);font-size:13px;padding-top:4px}
+.job h3{font-size:18px}
+.job .org{color:var(--accent-2);font-weight:500}
+.job p{color:var(--muted);margin-top:6px;font-size:15px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:6px;background:color-mix(in srgb,var(--accent) 20%,transparent);color:var(--accent);margin-left:8px;vertical-align:middle;font-weight:600}
+
+/* teaser */
+.teaser{margin-top:40px;border-radius:18px;padding:34px;position:relative;overflow:hidden;border:1px solid var(--line);
+  background:linear-gradient(135deg,#1a1033,#0d1b2e)}
+.teaser::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 4px);pointer-events:none}
+.teaser .k{color:#a99bff;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.teaser h3{color:#fff;font-size:26px;margin:8px 0}
+.teaser p{color:#b8bfd3;max-width:520px}
+.teaser .soon{position:absolute;right:28px;top:28px;font-size:12px;color:#fff;border:1px solid rgba(255,255,255,.25);padding:4px 10px;border-radius:999px}
+
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+a.card:hover{border-color:var(--accent);transform:translateY(-3px)}
+a.card h3::after{content:" \2197";color:var(--accent);font-size:15px}
+.card .top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}
+.card h3{font-size:18px}
+.card p{color:var(--muted);font-size:14.5px;flex:1}
+.card .tags{display:flex;gap:6px;flex-wrap:wrap}
+.card .tags span{font-size:12px;color:var(--accent-2)}
+.score{color:#22c55e}
+
+/* teaching */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.list a{display:flex;justify-content:space-between;padding:14px 16px;border:1px solid var(--line);border-radius:10px;margin-top:10px;background:var(--card)}
+.list a:hover{border-color:var(--accent)}
+.list small{color:var(--muted)}
+h4{font-size:15px;color:var(--muted);font-weight:500}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{font-size:clamp(30px,5vw,46px)}
+.contact p{color:var(--muted);margin:14px 0 28px}
+.contact .cta{justify-content:center}
+footer{padding:28px 0;color:var(--muted);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  .links{display:none}
+  .lang{margin-left:auto}
+  .hero{padding:70px 0 60px}
+  .job{grid-template-columns:1fr;gap:4px}
+  .two{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .teaser .soon{position:static;display:inline-block;margin-bottom:12px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="images/logofinal1.png" alt=""> Andrea Iodice</a>
+  <div class="links">
+    <a href="#esperienza"><span class="it">Esperienza</span><span class="en">Experience</span></a>
+    <a href="#progetti"><span class="it">Progetti</span><span class="en">Projects</span></a>
+    <a href="#certificazioni"><span class="it">Certificazioni</span><span class="en">Certifications</span></a>
+    <a href="#didattica"><span class="it">Didattica</span><span class="en">Teaching</span></a>
+    <a href="#contatti"><span class="it">Contatti</span><span class="en">Contact</span></a>
+  </div>
+  <div class="lang"><button data-set="it">IT</button><button data-set="en">EN</button></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow mono">~/iodic $ whoami</div>
+  <h1>Andrea Iodice<br><span class="grad">Cloud Engineer</span></h1>
+  <p class="lead">
+    <span class="it">Progetto e gestisco infrastrutture cloud su AWS in <b>Storm Reply</b>. Ingegnere informatico al Politecnico di Milano, con un passato tra sistemi Windows a basso livello, computer graphics in Vulkan e insegnamento. Nel tempo libero sviluppo videogiochi.</span>
+    <span class="en">I design and run cloud infrastructure on AWS at <b>Storm Reply</b>. Computer Science Engineer from Politecnico di Milano, with a background in low-level Windows systems, Vulkan computer graphics and teaching. In my spare time I make games.</span>
+  </p>
+  <div class="cta">
+    <a class="btn primary" href="#progetti"><span class="it">Guarda i progetti</span><span class="en">See projects</span> →</a>
+    <a class="btn" href="https://github.com/sethlans01">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/andrea-iodice-9abb28174">LinkedIn</a>
+  </div>
+  <div class="stack">
+    <span class="chip">AWS</span><span class="chip">Kubernetes</span><span class="chip">Datadog</span><span class="chip">Python</span>
+    <span class="chip">C / C++</span><span class="chip">Java</span><span class="chip">Vulkan</span><span class="chip">C# · Unity</span><span class="chip">Angular</span>
+  </div>
+</div></header>
+
+<section id="esperienza"><div class="wrap">
+  <div class="sec-head"><span class="n mono">01</span><h2><span class="it">Esperienza</span><span class="en">Experience</span></h2></div>
+  <div class="tl">
+    <div class="job">
+      <div class="when mono"><span class="it">apr 2026 - oggi</span><span class="en">Apr 2026 - now</span></div>
+      <div><h3>Cloud Engineer <span class="org">@ Storm Reply</span></h3>
+        <p><span class="it">Cloud computing su Amazon Web Services, osservabilità e container orchestration. Milano, ibrido.</span><span class="en">Cloud computing on Amazon Web Services, observability and container orchestration. Milan, hybrid.</span></p></div>
+    </div>
+    <div class="job">
+      <div class="when mono">2020 - 2026</div>
+      <div><h3><span class="it">Laurea Magistrale e Triennale in Ingegneria Informatica</span><span class="en">MSc &amp; BSc in Computer Science Engineering</span> <span class="org">@ Politecnico di Milano</span></h3>
+        <p><span class="it">Rappresentante degli studenti di Ingegneria Informatica. Progetto finale di Algoritmi e Principi dell'Informatica: 30 e lode.</span><span class="en">Student representative for Computer Science Engineering. Algorithms &amp; Principles of CS final project: 30 cum laude.</span></p></div>
+    </div>
+    <div class="job">
+      <div class="when mono">2023 - 2024</div>
+      <div><h3><span class="it">Docente di Informatica</span><span class="en">IT Teacher</span> <span class="org">@ IIS Luigi Galvani</span></h3>
+        <p><span class="it">Informatica, Sistemi e Tecnologie (Angular) per classi di seconda e quarta superiore.</span><span class="en">Computer Science, Systems and Web Technologies (Angular) for high-school classes.</span></p></div>
+    </div>
+    <div class="job">
+      <div class="when mono">2022 - 2023</div>
+      <div><h3><span class="it">Stage</span><span class="en">Intern</span> <span class="org">@ Cloud on the Cloud</span></h3>
+        <p><span class="it">Sviluppo di servizi per server aziendali: Windows Service e client HTTP in C++.</span><span class="en">Built services for enterprise servers: Windows Services and HTTP clients in C++.</span></p></div>
+    </div>
+  </div>
+
+  <div class="teaser">
+    <span class="soon mono">coming soon</span>
+    <div class="k mono">Kora Corporation</div>
+    <h3><span class="it">Sto sviluppando un videogioco.</span><span class="en">I'm building a videogame.</span></h3>
+    <p><span class="it">Sono lo sviluppatore principale di un progetto indie con Kora Corporation. Per ora è tutto top secret, ma presto ci saranno novità.</span><span class="en">I'm the lead developer of an indie project with Kora Corporation. It's under wraps for now. More soon.</span></p>
+  </div>
+</div></section>
+
+<section id="progetti"><div class="wrap">
+  <div class="sec-head"><span class="n mono">02</span><h2><span class="it">Progetti</span><span class="en">Projects</span></h2></div>
+  <div class="grid">
+    <div class="card">
+      <div class="top mono"><span>C++</span><span>2025</span></div>
+      <h3>Vulkan Renderer</h3>
+      <p><span class="it">Progetto di Computer Graphics: scene 3D in tempo reale con pipeline e shader scritti a mano in Vulkan.</span><span class="en">Computer Graphics project: real-time 3D scenes with hand-written Vulkan pipelines and shaders.</span></p>
+      <div class="tags mono"><span>#vulkan</span><span>#glsl</span></div>
+    </div>
+    <div class="card">
+      <div class="top mono"><span>Java</span><span>2024</span></div>
+      <h3>Networked Distributed Systems</h3>
+      <p><span class="it">Progetti del corso di sistemi distribuiti al Politecnico, sviluppati in gruppo.</span><span class="en">Team projects for the Networked Software for Distributed Systems course at PoliMi.</span></p>
+      <div class="tags mono"><span>#distributed</span><span>#java</span></div>
+    </div>
+    <div class="card">
+      <div class="top mono"><span>Java</span><span class="score">28/30</span></div>
+      <h3>My Shelfie - Digital Board Game</h3>
+      <p><span class="it">Versione multiplayer client-server del gioco da tavolo, con GUI, CLI, RMI e socket.</span><span class="en">Multiplayer client-server version of the board game, with GUI, CLI, RMI and sockets.</span></p>
+      <div class="tags mono"><span>#mvc</span><span>#networking</span></div>
+    </div>
+    <a class="card" href="https://github.com/sethlans01/progetto-API">
+      <div class="top mono"><span>C</span><span class="score">30L/30</span></div>
+      <h3><span class="it">Progetto API</span><span class="en">Algorithms Project</span></h3>
+      <p><span class="it">Implementazione ottimizzata in C di strutture dati e algoritmi, valutata su tempo e memoria.</span><span class="en">Optimised C implementation of data structures and algorithms, graded on time and memory.</span></p>
+      <div class="tags mono"><span>#algorithms</span><span>#performance</span></div>
+    </a>
+    <a class="card" href="https://github.com/sethlans01/Windows-Service">
+      <div class="top mono"><span>C++</span><span>Win32</span></div>
+      <h3>Windows Service &amp; WinHTTP</h3>
+      <p><span class="it">Codice base per servizi Windows e richieste HTTP native con WinHTTP.</span><span class="en">Boilerplate for Windows Services and native HTTP requests with WinHTTP.</span></p>
+      <div class="tags mono"><span>#win32</span><span>#systems</span></div>
+    </a>
+    <div class="card">
+      <div class="top mono"><span>C# · Unity</span><span>2025</span></div>
+      <h3>MamaMia</h3>
+      <p><span class="it">Videogioco sviluppato in Unity.</span><span class="en">A videogame built with Unity.</span></p>
+      <div class="tags mono"><span>#gamedev</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="certificazioni"><div class="wrap">
+  <div class="sec-head"><span class="n mono">03</span><h2><span class="it">Certificazioni</span><span class="en">Certifications</span></h2></div>
+  <div class="grid">
+    <a class="card" href="https://www.credly.com/badges/3388f60a-3687-470a-b640-2c8a7793e970">
+      <div class="top mono"><span>Anthropic</span><span><span class="it">nov 2026</span><span class="en">Nov 2026</span></span></div>
+      <h3>Claude Certified Associate - Foundations</h3>
+      <p><span class="it">Fondamenti di AI e utilizzo di Claude. Valida fino a novembre 2027.</span><span class="en">AI fundamentals and working with Claude. Valid until November 2027.</span></p>
+      <div class="tags mono"><span>#ai</span><span>#claude</span></div>
+    </a>
+  </div>
+</div></section>
+
+<section id="didattica"><div class="wrap">
+  <div class="sec-head"><span class="n mono">04</span><h2><span class="it">Didattica e appunti</span><span class="en">Teaching &amp; notes</span></h2></div>
+  <div class="two">
+    <div class="list">
+      <h4><span class="it">Appunti universitari</span><span class="en">University notes</span> (IT)</h4>
+      <a href="notes/BD1/Basi di Dati 1.html">Basi di Dati 1 <small>→</small></a>
+      <a href="notes/Ingegneria del Software/Ingegneria del Software.html">Ingegneria del Software <small>→</small></a>
+    </div>
+    <div class="list">
+      <h4><span class="it">Materiali per le mie classi</span><span class="en">Material for my classes</span> (IT)</h4>
+      <a href="https://sethlans01.github.io/Angular4F/">4F · Tecnologie (Angular) <small>→</small></a>
+      <a href="https://sethlans01.github.io/Sistemi4F/">4F · Sistemi e Reti <small>→</small></a>
+      <a href="https://sethlans01.github.io/Informatica2B/">2B · Informatica <small>→</small></a>
+    </div>
+  </div>
+</div></section>
+
+<section id="contatti" class="contact"><div class="wrap">
+  <h2><span class="it">Parliamo.</span><span class="en">Let's talk.</span></h2>
+  <p><span class="it">Per lavoro, progetti o anche solo per fare due chiacchiere su cloud e gamedev.</span><span class="en">About work, projects, or just to chat about cloud and gamedev.</span></p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:sethlans01.developer@gmail.com">Email</a>
+    <a class="btn" href="https://www.linkedin.com/in/andrea-iodice-9abb28174">LinkedIn</a>
+    <a class="btn" href="https://github.com/sethlans01">GitHub</a>
+  </div>
+</div></section>
+
+<footer class="mono">© 2026 Andrea Iodice</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, saved=null;
+  try{saved=localStorage.getItem('lang')}catch(e){}
+  var lang=saved||((navigator.language||'it').slice(0,2)==='it'?'it':'en');
+  function set(l){root.dataset.lang=l;root.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
+  set(lang);
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set)}});
+})();
+</script>
+</body>
 </html>
